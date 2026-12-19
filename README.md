@@ -1,4 +1,3 @@
-# dw1028.github.io
 
 <!DOCTYPE html>
 <html lang="ko">
@@ -280,7 +279,7 @@
           <!-- 구글 드라이브 열기 -->
           <a
             class="btn"
-            href="https://drive.google.com/file/d/1yp5XWo3PO1I1T5PCw3p-9ux7rOisL6-Bm/view"
+            href="https://drive.google.com/file/d/1yp5XWo3POI1T5PCw3p-9ux7rOisL6-Bm/view?usp=sharing"
             target="_blank">
             OPEN IN DRIVE ↗
           </a>
@@ -290,7 +289,7 @@
         <!-- 홈페이지 내부 미리보기 -->
         <iframe
           class="preview"
-          src="https://drive.google.com/file/d/1yp5XWo3POI1T5PCw3p-9ux7rOisL6-Bm/view?usp=drive_link"
+          src="https://drive.google.com/file/d/1yp5XWo3PO1I1T5PCw3p-9ux7rOisL6-Bm/preview"
           title="Google Drive document preview">
         </iframe>
 
